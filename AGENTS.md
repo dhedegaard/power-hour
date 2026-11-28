@@ -16,5 +16,6 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - `npm run dev` / `npm run build` / `npm run start`
 - `npm run lint` (ESLint)
+- `npm run typecheck` (`next typegen` + `tsc --noEmit`)
 
-No tests and no typecheck script; verify with `lint` + `build`. No GitHub Actions; Vercel deploys on push to `main`.
+No tests; verify with `typecheck`, `lint` and `build`. CI (`.github/workflows/ci.yml`) runs those three on pushes to `main` and PRs; Vercel deploys on push to `main`.
